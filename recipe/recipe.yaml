@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-systemd
-  version: "0.2.0"
+  version: "0.2.1"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/airflow-systemd/airflow_systemd-${{ version }}.tar.gz
-  sha256: d150dbd385e3f0b4738ae3487256e498afce4ee0b69c0f6657415412ac84810b
+  sha256: 8881054cebc6061742149207a61256693c7e2186594f404f0b4fdd84938ca36c
 
 build:
   number: 0
